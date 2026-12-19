@@ -1,0 +1,21 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# Database (contains users and files)
+*.db
+
+# Node
+node_modules/
+frontend/.next/
+frontend/out/
+
+# Environment files and secrets
+.env
+.env.*
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
