@@ -30,6 +30,7 @@ scripts/   Standalone crypto proof (test-crypto.ts)
 ## Run it locally (Windows PowerShell)
 
 Backend:
+
 ```
 cd backend
 python -m venv venv
@@ -39,13 +40,14 @@ python app.py
 ```
 
 Frontend (in a second terminal):
+
 ```
 cd frontend
 npm install
 npm run dev
 ```
 
-Open http://localhost:3000. Use two browser windows (one incognito) to act as two users.
+Open <http://localhost:3000>. Use two browser windows (one incognito) to act as two users.
 
 Extra pages: `/tests` (security and performance tests) and `/lab` (live algorithm tests).
 
@@ -58,7 +60,3 @@ Extra pages: `/tests` (security and performance tests) and `/lab` (live algorith
 - Whole files are encrypted in memory (no chunking)
 - `/debug/tamper` is a demo-only route and must never exist in production
 - Flask runs in debug mode over plain HTTP, for local use only
-
-## Author
-
-Isha Joshi, Information Technology
